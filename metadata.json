@@ -1,0 +1,6 @@
+{
+  "name": "The Gemini Word Challenge (GWC)",
+  "description": "เกมทายคำศัพท์ภาษาอังกฤษแบบเติมช่องว่าง 10 คำต่อรอบ พร้อมคำจำกัดความอังกฤษ-ไทย ตัวช่วย Unveil a Letter และภาพประกอบคำศัพท์เมื่อตอบถูก",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
